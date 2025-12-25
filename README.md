@@ -2,6 +2,9 @@
 
 This project is a responsive portfolio website built to practice and improve my front-end development skills. It focuses on CSS styling, media queries, and responsive design principles to ensure a consistent experience across desktop and mobile devices.
 
+## Live Demo
+https://sakiw3484.github.io/Responsive-Portfolio-Website-Practice-Project/
+
 ## Features
 
 - **Fully Responsive Design**  
