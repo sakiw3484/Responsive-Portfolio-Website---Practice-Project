@@ -68,7 +68,3 @@ Currently, the website uses only three breakpoints (1400px, 1200px, and 600px), 
 - Implement CSS Grid for more complex layouts
 - Add a dark mode toggle
 
-
-<img width="1415" height="750" alt="Screenshot 2025-12-25 at 11 55 45 AM" src="https://github.com/user-attachments/assets/ed263be7-0b20-40ac-b30d-5185afe9eeca" />
-
-![IMG_7133](https://github.com/user-attachments/assets/663be753-6a88-4c76-aec2-60a8b49b81d1)
